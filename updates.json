@@ -6,6 +6,11 @@
           "version": "1.0.0",
           "update_link": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/4YjJ6rzOwW1Yfw/xpi/1.0.0.xpi",
           "update_hash": "sha256:008a9233b558fc0e7f645f16317400ada927988ad723c0702f7c96b2db9c4d91"
+        },
+        {
+          "version": "1.0.1",
+          "update_link": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/4YjJ6rzOwW1Yfw/xpi/1.0.1.xpi",
+          "update_hash": "sha256:5d1707b6c9d304983a1c28fe019442932177c6d74b25f3c2bf2a449535d4716c"
         }
       ]
     }
